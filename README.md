@@ -15,7 +15,8 @@ role-based access, and React / Next.js / React Native clients.
 - **Sports club management platform:** a 14-service Node.js/PostgreSQL platform behind a unified API gateway, built and run as IT Lead.
 - **Agri-food marketplace** (founder, owner & lead developer): Next.js 15 / React 19 web app, a React Native courier app, 13+ Fastify services,
   Supabase Realtime and marketplace payments.
-- **Modular business-management SaaS** (founder, owner & lead architect): a multi-tenant re-architecture of a live system, nearing production launch.
+- **[Senkronom](https://senkronom.com)** · *founder, owner & lead architect · live in production*: a multi-tenant business-management SaaS (POS, orders, payments, stock, CRM, reports)
+  built as 19 modular NestJS services on PostgreSQL (Prisma), Next.js 15 / React 19 portals and RabbitMQ events; runs as SaaS or self-hosted.
 - **[ANTRE](https://github.com/okmen1306/antre-showcase)** (founder & developer): a real-time 3D product configurator (three.js, WebGL 2, offline PWA).
 - **Unreleased commercial platform** (founder, owner & lead engineer): TypeScript/Node.js backend, Supabase Storage + RLS, payments and SMS OTP.
 - Also my own: a virtual classroom platform, a gym-membership app and e-commerce web apps (Next.js, React, FastAPI).
