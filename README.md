@@ -12,7 +12,7 @@ role-based access, and React / Next.js / React Native clients.
 
 - **[PMS Platform](https://github.com/okmen1306/pms-platform)** · *founder & owner · in active development*: a project management system built as an API gateway plus 11 Fastify services
   on Supabase/PostgreSQL with RLS and permission-based RBAC, RabbitMQ events, Redis, a React 18 frontend, ~390 tests and CI.
-- **Sports club management platform:** a 14-service Node.js/PostgreSQL platform behind a unified API gateway, built and run as IT Lead.
+- **Sports club management platform:** an 18-service management platform with Node.js, PostgreSQL and a React frontend (~90,000 lines of code), designed and built single-handedly as IT Lead.
 - **Agri-food marketplace** (founder, owner & lead developer): Next.js 15 / React 19 web app, a React Native courier app, 13+ Fastify services,
   Supabase Realtime and marketplace payments.
 - **[Senkronom](https://senkronom.com)** · *founder, owner & lead architect · live in production*: a multi-tenant business-management SaaS (POS, orders, payments, stock, CRM, reports)
